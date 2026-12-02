@@ -1,6 +1,7 @@
 agent-framework-core>=1.19.0
-agent-framework-foundry
-# Transitive dependency of agent-framework-foundry. Versions below 2.11.0
-# bundle a compromised eMudhra intermediate certificate.
+agent-framework-foundry>=1.16.2
+# azure-ai-projects below 2.11.0 bundles a compromised eMudhra intermediate
+# certificate. agent-framework-foundry still allows those versions, so keep
+# this line until it requires 2.11.0 or later.
 azure-ai-projects>=2.11.0
 microsoft-opentelemetry
